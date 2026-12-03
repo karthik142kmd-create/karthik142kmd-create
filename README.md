@@ -12,7 +12,6 @@
 <p><a href="https://github.com/karthik142kmd-create">GitHub</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/239849952?u=32b2087c190fae8da53c6b02598eb809785a4746&amp;v=4" width="180" alt="Shiva Karthik GitHub avatar" />
 </td>
 </tr>
 </table>
